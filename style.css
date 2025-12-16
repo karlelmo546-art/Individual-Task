@@ -1,0 +1,153 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+/* Page background */
+body {
+    background: linear-gradient(135deg, #131616, #48494d);
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* Header */
+header {
+    margin-top: 20px;
+    color: #fff;
+    animation: fadeDown 1s ease;
+}
+
+/* Main form container */
+main {
+    background: #fff;
+    padding: 25px;
+    width: 350px;
+    border-radius: 10px;
+    margin-top: 20px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+    animation: fadeUp 1s ease;
+}
+
+/* Labels */
+label {
+    font-weight: bold;
+}
+
+/* Inputs and select */
+input, select {
+    width: 100%;
+    padding: 8px;
+    margin-top: 5px;
+    margin-bottom: 15px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+}
+
+/* Radio buttons */
+input[type="radio"] {
+    width: auto;
+}
+
+/* Checkbox */
+input[type="checkbox"] {
+    width: auto;
+}
+
+/* Button */
+button {
+    width: 100%;
+    padding: 10px;
+    background: #4a6cf7;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: transform 0.3s, background 0.3s;
+}
+
+button:hover {
+    background: #3a56d4;
+    transform: scale(1.05);
+}
+
+/* Footer */
+footer {
+    margin-top: 20px;
+    color: #fff;
+    animation: fadeUp 1.5s ease;
+}
+
+/* Animations */
+@keyframes fadeUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes fadeDown {
+    from {
+        opacity: 0;
+        transform: translateY(-30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+.terms-page {
+    background: #121212;
+    color: #e0e0e0;
+}
+
+/* Terms Header */
+.terms-page header {
+    margin-top: 30px;
+    color: #ffffff;
+    animation: fadeDown 1s ease;
+}
+
+/* Terms Content Box */
+.terms-page main {
+    background: #1e1e1e;
+    padding: 30px;
+    width: 70%;
+    max-width: 700px;
+    border-radius: 12px;
+    margin-top: 25px;
+    box-shadow: 0 15px 30px rgba(0,0,0,0.6);
+    animation: fadeUp 1s ease;
+}
+
+/* Paragraph spacing */
+.terms-page p {
+    margin-bottom: 15px;
+    line-height: 1.6;
+}
+
+/* Footer Link */
+.terms-page footer {
+    margin-top: 30px;
+}
+
+/* Back link styling */
+.terms-page a {
+    color: #4a6cf7;
+    text-decoration: none;
+    font-weight: bold;
+    transition: color 0.3s;
+}
+
+.terms-page a:hover {
+    color: #8aa2ff;
+}

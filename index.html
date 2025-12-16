@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8">
+    <title>Registration Form</title>
+</head>
+<body>
+
+<header>
+    <h1>User Registration</h1>
+</header>
+
+<main>
+    <form action="#" method="post">
+
+        
+        <label for="fullname">Full Name:</label><br>
+        <input type="text" id="fullname" name="fullname" required minlength="3"><br><br>
+
+        
+        <label for="email">Email Address:</label><br>
+        <input type="email" id="email" name="email" required><br><br>
+
+        
+        <label for="password">Password:</label><br>
+        <input type="password" id="password" name="password"
+               required
+               minlength="8"
+               pattern="^(?=.*[0-9])(?=.*[!@#$%^&*]).{8,}$"
+               title="Must be at least 8 characters, include 1 number and 1 special character"><br><br>
+
+        
+        <label for="confirmPassword">Confirm Password:</label><br>
+        <input type="password" id="confirmPassword" name="confirmPassword" required><br><br>
+
+        
+        <label>Gender:</label><br>
+        <input type="radio" name="gender" value="male" required> Male<br>
+        <input type="radio" name="gender" value="female"> Female<br>
+        <input type="radio" name="gender" value="other"> Other<br><br>
+
+        
+        <label for="dob">Date of Birth:</label><br>
+        <input type="date" id="dob" name="dob" required><br><br>
+
+        
+        <label for="country">Country:</label><br>
+        <select id="country" name="country" required>
+            <option value="">-- Select Country --</option>
+            <option value="philippines">Philippines</option>
+            <option value="usa">United States</option>
+            <option value="canada">Canada</option>
+            <option value="australia">Australia</option>
+        </select><br><br>
+
+        
+        <input type="checkbox" id="terms" name="terms" required>
+        <label for="terms">
+            I agree to the <a href="terms.html" target="_blank">Terms & Conditions</a>
+        </label><br><br>
+
+       
+        <button type="submit">Register</button>
+
+    </form>
+</main>
+
+<footer>
+    <p>&copy; 2025 Registration Form</p>
+</footer>
+
+<script>
+    
+    document.querySelector("form").addEventListener("submit", function (e) {
+        const dob = new Date(document.getElementById("dob").value);
+        const today = new Date();
+        const age = today.getFullYear() - dob.getFullYear();
+        const monthDiff = today.getMonth() - dob.getMonth();
+
+        if (age < 18 || (age === 18 && monthDiff < 0)) {
+            alert("You must be at least 18 years old.");
+            e.preventDefault();
+        }
+
+        
+        const password = document.getElementById("password").value;
+        const confirmPassword = document.getElementById("confirmPassword").value;
+
+        if (password !== confirmPassword) {
+            alert("Passwords do not match.");
+            e.preventDefault();
+        }
+    });
+</script>
+
+</body>
+</html>
